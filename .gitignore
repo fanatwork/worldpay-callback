@@ -1,0 +1,20 @@
+# Environment files with secrets
+.env
+.env.staging
+.env.production
+
+# Keep example file
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
